@@ -38,7 +38,7 @@ test('requests the public index with GET and without credentials or authorizatio
 
 test('returns stable-ID lookup results with cache metadata', async () => {
   const { fetchImpl } = fakeFetch(index());
-  const client = createTechMapClient({ fetchImpl });
+  const client = createTechMapClient({ fetchImpl, now: () => Date.parse('2026-12-12T20:20:00Z') });
   const result = await client.lookup({ id: 'component.techmap-static-index' });
   assert.equal(result.results.length, 1);
   assert.equal(result.results[0].id, 'component.techmap-static-index');
