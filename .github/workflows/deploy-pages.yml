@@ -40,10 +40,6 @@ jobs:
         run: npm run test:techmap
       - name: Test shared TechMap client
         run: npm run test:techmap-client
-      - name: Verify remote TechMap CLI consumer
-        run: npm run techmap:lookup -- --remote --id component.techmap-static-index
-      - name: Verify agent preflight consumer
-        run: npm run techmap:preflight -- --id component.techmap-static-index
       - name: Build documentation
         run: npm run build
       - name: Upload Pages artifact
@@ -67,3 +63,23 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  verify-remote:
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    needs: deploy
+    permissions:
+      contents: read
+    runs-on: ubuntu-24.04
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Setup Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Verify remote TechMap CLI consumer after Pages deployment
+        run: npm run techmap:lookup -- --remote --id component.techmap-static-index
+      - name: Verify remote agent preflight after Pages deployment
+        run: npm run techmap:preflight -- --id component.techmap-static-index
