@@ -31,17 +31,18 @@ These files are intended for fast agent lookup. Catalogs are descriptive metadat
 
 - [Cloud Event Fabric v1](docs/cloud-event-fabric-v1.md) — bidirectional event contract, idempotency and security requirements. The schema is published; ingress/read transport is not deployed.
 - [Inventory counts and evidence boundaries](docs/inventory-counts.md) — explains why repository, asset, TechMap-row and provider-resource counts are different measures.
+- [Ubuntu Desktop Session API preview](docs/ubuntu-desktop-session-api-preview.md) — planned tenant-scoped Ubuntu desktop capability; source/review status only, no live public endpoint.
 
 ## SYMBIOTYC Cloud — Documentation & Integration
 
 ### Canonical Documentation
-- [Public API Wiki](https://github.com/SYMBIOTYC/CLOUD)
+- [Public API Wiki](https://github.com/SpineAnimator/CLOUD)
 - [Public Site](https://symbiotyc.github.io/CLOUD/) — target URL; live publication not independently verified
 
 ### Component Documentation
 - Sector: Public API Wiki / API Catalog
-- [Canonical sector documentation](<https://github.com/SYMBIOTYC/CLOUD>)
-- Component repository: https://github.com/SYMBIOTYC/CLOUD
+- [Canonical sector documentation](https://github.com/SpineAnimator/CLOUD)
+- Component repository: https://github.com/SpineAnimator/CLOUD
 
 ### Ownership
 - Platform architecture: private Cloud Wiki
