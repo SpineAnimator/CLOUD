@@ -37,4 +37,4 @@ The runner is GitHub-hosted and ephemeral. It is not a customer-owned self-hoste
 
 ## Status
 
-Source implementation is in review. The broker is not deployed; secrets and repository variables are not configured; the website integration and authenticated viewer are not implemented. This contract is preview-only.
+The runner workflow, broker source and Durable Object store are merged into `SYMBIOTYC/CLOUD-COMPUTE/main` (commit `6d38ac253cc7413d5f06242b31661e0723914fa2`). Linux CI, Bootstrap CI and the Ubuntu desktop smoke workflow passed; see [smoke run #9](https://github.com/SYMBIOTYC/CLOUD-COMPUTE/actions/runs/53013828849). The broker is still not deployed; secrets and repository variables are not configured; website integration, tenant authorization and authenticated viewer are not implemented. This contract remains preview-only.
