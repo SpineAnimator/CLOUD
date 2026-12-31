@@ -1,3 +1,8 @@
+---
+title: Ubuntu Desktop Session API Preview
+description: Planned tenant-scoped Ubuntu desktop sessions in Symbiotyc Cloud, including API boundaries, security requirements and deployment status.
+---
+
 # Ubuntu Desktop Session API — Public Contract Preview
 
 This page describes the planned public capability. It is not a declaration that a production endpoint is live.
